@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karachi Grill - Fine Dining</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">🍽️ Karachi Grill</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#reservation">Reservation</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">☰</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Experience Authentic<br><span>Pakistani Cuisine</span></h1>
+            <p>A journey of flavors from the heart of Karachi</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn-primary">View Menu</a>
+                <a href="#reservation" class="btn-secondary">Book a Table</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <h2 class="section-title">Our <span>Menu</span></h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <div class="menu-icon">🍖</div>
+                <h3>Karachi BBQ Platter</h3>
+                <p>Seekh kabab, boti, tikka served with naan</p>
+                <span class="price">Rs. 1,800</span>
+            </div>
+            <div class="menu-card">
+                <div class="menu-icon">🍛</div>
+                <h3>Nihari Special</h3>
+                <p>Slow cooked beef with aromatic spices</p>
+                <span class="price">Rs. 850</span>
+            </div>
+            <div class="menu-card">
+                <div class="menu-icon">🥘</div>
+                <h3>Biryani Royal</h3>
+                <p>Dum cooked basmati rice with tender meat</p>
+                <span class="price">Rs. 950</span>
+            </div>
+            <div class="menu-card">
+                <div class="menu-icon">🍗</div>
+                <h3>Peshwari Karahi</h3>
+                <p>Traditional karahi with fresh tomatoes</p>
+                <span class="price">Rs. 1,200</span>
+            </div>
+            <div class="menu-card">
+                <div class="menu-icon">🫓</div>
+                <h3>Tandoori Basket</h3>
+                <p>Assorted tandoori breads with dips</p>
+                <span class="price">Rs. 450</span>
+            </div>
+            <div class="menu-card">
+                <div class="menu-icon">🍮</div>
+                <h3>Dessert Platter</h3>
+                <p>Gulab jamun, kheer, and zarda</p>
+                <span class="price">Rs. 600</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <h2 class="section-title">About <span>Us</span></h2>
+            <p>Karachi Grill has been serving authentic Pakistani cuisine since 2005. Our chefs bring decades of experience and passion to every dish, using only the finest ingredients and traditional recipes passed down through generations.</p>
+            <div class="stats">
+                <div class="stat">
+                    <h3>18+</h3>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat">
+                    <h3>50+</h3>
+                    <p>Menu Items</p>
+                </div>
+                <div class="stat">
+                    <h3>10k+</h3>
+                    <p>Happy Customers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="reservation" id="reservation">
+        <h2 class="section-title">Book a <span>Table</span></h2>
+        <div class="reservation-form">
+            <input type="text" placeholder="Your Name" id="res-name">
+            <input type="email" placeholder="Your Email" id="res-email">
+            <input type="tel" placeholder="Phone Number" id="res-phone">
+            <input type="date" id="res-date">
+            <select id="res-guests">
+                <option>1 Person</option>
+                <option>2 Persons</option>
+                <option>3-5 Persons</option>
+                <option>6-10 Persons</option>
+                <option>10+ Persons</option>
+            </select>
+            <textarea placeholder="Special Requests..." id="res-message"></textarea>
+            <button class="btn-primary" onclick="submitReservation()">Book Now</button>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Contact <span>Us</span></h2>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>Block 5, Clifton, Karachi, Pakistan</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <p>+92 321 1234567</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>info@karachigrill.com</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <p>Mon-Sun: 12:00 PM - 12:00 AM</p>
+                </div>
+            </div>
+            <div class="contact-form">
+                <input type="text" placeholder="Your Name" id="con-name">
+                <input type="email" placeholder="Your Email" id="con-email">
+                <textarea placeholder="Your Message..." id="con-message"></textarea>
+                <button class="btn-primary" onclick="submitContact()">Send Message</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Karachi Grill. All Rights Reserved.</p>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
